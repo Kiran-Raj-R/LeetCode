@@ -70,6 +70,7 @@ LeetCode problems done.
 | [0283-move-zeroes](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0283-move-zeroes/) | Easy |
 | [0414-third-maximum-number](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0414-third-maximum-number/) | Easy |
 | [0622-design-circular-queue](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0682-baseball-game](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0682-baseball-game/) | Easy |
 | [0704-binary-search](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0704-binary-search/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
@@ -176,6 +177,7 @@ LeetCode problems done.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/Kiran-Raj-R/LeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 ## Interactive
 | Problem Name | Difficulty |
 | ------- | ------- |
